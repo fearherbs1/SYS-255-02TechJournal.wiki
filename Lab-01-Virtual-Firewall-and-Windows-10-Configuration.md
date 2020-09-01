@@ -3,9 +3,14 @@
 ![](https://i.imgur.com/5YuTGcU.png)
 
 ### We did this by configuring the correct network interfaces for each device on VSphere.
-## Pf Sense
+## pfSense
 Here We used the Command line Configure and Web UI to configure the router with our given ip's:
+
 ![](https://i.imgur.com/e6gm9ud.png)
+
+And here is an example of configuring Via the Web Gui
+
+![](https://i.imgur.com/Lh6UBBL.png)
 
 Once the config was complete the internet was now accessible from our windows host machine!
 ![](https://i.imgur.com/8isYyyi.png)
