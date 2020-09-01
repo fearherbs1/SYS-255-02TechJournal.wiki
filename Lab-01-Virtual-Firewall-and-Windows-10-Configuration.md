@@ -1,5 +1,5 @@
 # Virtual Firewall and Windows 10 Configuration
-## In this lab we basically configured networking for our pf Sense Box and Windows 10 Box To match the network map seen Below: 
+## In this lab we configured networking for our pf Sense box and Windows 10 box to match the network map seen Below: 
 ![](https://i.imgur.com/5YuTGcU.png)
 
 ### We did this by configuring the correct network interfaces for each device on VSphere.
