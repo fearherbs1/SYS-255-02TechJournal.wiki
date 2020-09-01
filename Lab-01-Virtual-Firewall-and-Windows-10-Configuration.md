@@ -11,8 +11,8 @@ Now that everything is set up, we can now experiment with all sorts of technolog
 Some terms that were present in this lab were:
 * “invoking PowerShell” I overthought this at first but then realized invoking just means using, so I spun up power shell and did my commands to confirm a network connection. 
 
-*“Hops”. Hops are basically the steps a packet takes through a network via the devices it passes through.
+* “Hops”. Hops are basically the steps a packet takes through a network via the devices it passes through.
 
-*“VLANs” While we did not configure any here, VLANs are virtual LANs, allowing us to split up 1 lan into many segments.
+* “VLANs” While we did not configure any here, VLANs are virtual LANs, allowing us to split up 1 lan into many segments.
 
 
