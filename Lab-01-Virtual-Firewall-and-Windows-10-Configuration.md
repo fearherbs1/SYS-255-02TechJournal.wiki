@@ -14,7 +14,8 @@ And here is an example of configuring ipv4 on the LAN side Via the Web Gui
 
 ## Windows 10
 
-On windows, All we had to do was Imput The correct Lan Ip 
+On windows, All we had to do was Input The correct LAN IP:
+![](https://i.imgur.com/UYBwc9Q.png) 
 
 Once the config was complete the internet was now accessible from our windows host machine!
 ![](https://i.imgur.com/8isYyyi.png)
