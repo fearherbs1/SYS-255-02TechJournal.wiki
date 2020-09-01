@@ -8,9 +8,13 @@ Here We used the Command line Configure and Web UI to configure the router with 
 
 ![](https://i.imgur.com/e6gm9ud.png)
 
-And here is an example of configuring Via the Web Gui
+And here is an example of configuring ipv4 on the LAN side Via the Web Gui
 
 ![](https://i.imgur.com/Lh6UBBL.png)
+
+## Windows 10
+
+On windows, All we had to do was Imput The correct Lan Ip 
 
 Once the config was complete the internet was now accessible from our windows host machine!
 ![](https://i.imgur.com/8isYyyi.png)
