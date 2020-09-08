@@ -6,3 +6,14 @@ After assigning an ip address to our windows server box, we added the active dir
 This was done in the server manager as seen below: 
 
 ![](https://i.imgur.com/aITmY8Y.png)
+
+Once That was all Set It was time to set some dns records
+## Step 2 DNS
+Next we added some dns records to our windows server's DNS server
+this was done in the DNS manager and the Records created can be seen below:
+
+### Forward Records:
+![](https://i.imgur.com/d50gLkg.png)
+
+### Reverse Records:
+![](https://i.imgur.com/DMN0ukt.png)
