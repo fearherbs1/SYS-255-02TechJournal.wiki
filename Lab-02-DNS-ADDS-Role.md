@@ -18,6 +18,9 @@ this was done in the DNS manager and the Records created can be seen below:
 ### Reverse Records:
 ![](https://i.imgur.com/DMN0ukt.png)
 
-We can now ping each device from its hostname and look its hostname from its Ip address:
+We can now ping each device from its hostname and look its hostname from its ip address:
+
 ![](https://i.imgur.com/RjZ5YGP.png)
+
+### YAY no more number memorization!
 
