@@ -24,11 +24,15 @@ We can now ping each device from its hostname and look its hostname from its ip 
 
 ### YAY no more number memorization!
 
-## Step 3 Join Domain with work station:
+## Step 3 join the domain on our workstation:
 First, We added some user accounts in AD to use to log on with our PC:
 
 ![](https://i.imgur.com/VsIOfnT.png)
 
 Notice How 2 accounts were made, One was added to the domain admins group and has full permissions, while the other one does not.
 
+Once that was done we can log in to our workstation, Set the DNS server to our Domain Controller's ip address <---- IMPORTANT,
+and join the domain within the control panel.
+
+![](https://i.imgur.com/lA4l4IV.png)
 
