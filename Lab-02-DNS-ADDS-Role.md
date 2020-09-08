@@ -36,3 +36,9 @@ and join the domain within the control panel.
 
 ![](https://i.imgur.com/lA4l4IV.png)
 
+Now that we joined the domain, the computer will show up in AD under Computers, And we will be able to utilize our DNS records
+on our workstation!
+
+![](https://i.imgur.com/c9D2QtI.png)
+
+![](https://i.imgur.com/nR3UBhY.png)
