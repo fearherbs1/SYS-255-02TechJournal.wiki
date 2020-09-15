@@ -8,6 +8,8 @@
 
 [Lab 02 DNS ADDS Role](https://github.com/fearherbs1/SYS-255-02TechJournal/wiki/Lab-02-DNS-ADDS-Role)
 
+[Lab 3 Linux](https://github.com/fearherbs1/SYS-255-02TechJournal/wiki/Lab-3-Linux)
+
 
 ## Network Map
 ### Our network is constantly changing with every Lab, The current network map can be seen below
