@@ -6,3 +6,4 @@
 
 ## Network Map
 ### Our network is constantly changing with every Lab, The current network map can be seen below
+![](https://i.imgur.com/4qAz4wK.png)
