@@ -31,4 +31,17 @@ We can then ping the device via the host name from our workstation!
 ![](https://i.imgur.com/EpLHGVP.png)
 
 ## Part 4 SSH
+Now that DNS is all setup, we can SSH into our Linux box from our workstation via power shell remotely! 
+
+![](https://i.imgur.com/neEgw58.png)
+
+## Part 5 3 Linux commands
+
+Here are 3 linux commands I found while messing around in my new linux box
+
+1. `rm` Used to delete objects and files
+2. `cat` outputs contents of a file to the console
+3. `ps` shows the stats of a specific process
+
+
 
