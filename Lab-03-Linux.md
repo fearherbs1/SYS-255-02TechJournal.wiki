@@ -9,3 +9,9 @@ Output of the file after network connection is all set up:
 We can now ping Outside!
 
 ![](https://i.imgur.com/IJBBCoq.png)
+
+## Part 2 User Creation
+We then used the following commands to create our user and give it admin permissions:
+`useradd thomas
+passwd thomas
+usermod -aG wheel thomas`
