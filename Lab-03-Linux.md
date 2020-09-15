@@ -5,3 +5,7 @@ This is done by editing the /etc/sysconfig/network-scripts/ifcfg-ens192 File
 Output of the file after network connection is all set up:
 
 ![](https://i.imgur.com/hQgCiLZ.png)
+
+We can now ping Outside!
+
+![](https://i.imgur.com/IJBBCoq.png)
