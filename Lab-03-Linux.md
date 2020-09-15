@@ -1,0 +1,6 @@
+# In This Lab we will Set up our centOS linux box and Access it remotely via SSH
+## Part 1 Network Setup
+In order to connect to all our devices on the network, we need to assign this box an ip address
+This is done by editing the /etc/sysconfig/network-scripts/ifcfg-ens192 File
+Output of the file after network connection is all set up:
+![](https://i.imgur.com/hQgCiLZ.png)
