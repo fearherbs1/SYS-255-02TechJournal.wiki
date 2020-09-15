@@ -12,6 +12,7 @@ We can now ping Outside!
 
 ## Part 2 User Creation
 We then used the following commands to create our user and give it admin permissions:
-`useradd thomas
-passwd thomas
-usermod -aG wheel thomas`
+
+1. `useradd thomas`
+1. `passwd thomas`
+1. `usermod -aG wheel thomas`
