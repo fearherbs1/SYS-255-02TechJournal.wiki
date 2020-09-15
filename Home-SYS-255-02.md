@@ -8,7 +8,7 @@
 
 [Lab 02 DNS ADDS Role](https://github.com/fearherbs1/SYS-255-02TechJournal/wiki/Lab-02-DNS-ADDS-Role)
 
-[Lab 3 Linux](https://github.com/fearherbs1/SYS-255-02TechJournal/wiki/Lab-3-Linux)
+[Lab 03 Linux](https://github.com/fearherbs1/SYS-255-02TechJournal/wiki/Lab-3-Linux)
 
 
 ## Network Map
