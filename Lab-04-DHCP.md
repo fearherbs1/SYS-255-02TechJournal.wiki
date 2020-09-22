@@ -41,4 +41,11 @@ It works in a similar manner as dhcp.
 3. The BOOTP server ALSO gives the client access to its boot image so the client can start its operating system
 The RFC numbers for BOOTP are 951 and 1084
 While DHCP is used 99% of the time, BOOTP is still used in some legacy networks. 
-### 3.) 
+### 3.) DHCP Failover
+To provide redundancy, DHCP Failover can be configured on various servers.
+This configuration allows 2 or more DHCP servers to control the same pool of addresses. 
+This will prevent new clients from not being able to obtain ip addresses if the dhcp server goes down.
+This is configured by setting up "DHCP peers".
+This allows the servers to communicate about various dhcp data.
+Then a primary and secondary dhcp server is selected.
+The secondary can then take over if the primary goes down.
