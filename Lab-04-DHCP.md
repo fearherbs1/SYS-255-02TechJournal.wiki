@@ -33,3 +33,11 @@ DHCP reservations are used when it is critical that the ip address of a particul
 This can be used on webservers, fileservers, ect.
 When a DHCP reservation is made, only the host with that particular mac address can use that ip address.
 This prevents the DHCP server from giving it out to another host and messing up all configurations that were done for other services on an IP basis.
+### 2.) BOOTP Protocol (Bootstrap)
+BOOTP is in short a more legacy version of DHCP
+It works in a similar manner as dhcp.
+1. BOOTP request is sent out over the network (contains the users MAC address)
+2. The BOOTP server replies with network information for the client to use
+3. The BOOTP server ALSO gives the client access to its boot image so the client can start its operating system
+
+
