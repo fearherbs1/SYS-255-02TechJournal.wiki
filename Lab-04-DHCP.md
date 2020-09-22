@@ -39,5 +39,6 @@ It works in a similar manner as dhcp.
 1. BOOTP request is sent out over the network (contains the users MAC address)
 2. The BOOTP server replies with network information for the client to use
 3. The BOOTP server ALSO gives the client access to its boot image so the client can start its operating system
-
-
+The RFC numbers for BOOTP are 951 and 1084
+While DHCP is used 99% of the time, BOOTP is still used in some legacy networks. 
+### 3.) 
