@@ -12,5 +12,16 @@ Next we configure our firewall to allow dhcp traffic through by using these comm
 2. `firewall-cmd --reload`
 
 Finally we start the service and DHCP is good to go!
+
 ![](https://i.imgur.com/K09vIjA.png)
 
+## Part 2 Client Connection
+To make sure everything is working, we remove the static settings from our windows client and wait a few seconds...
+
+Success! our windows box has an ip address and the DHCP sever logged the entry!
+
+
+![](https://i.imgur.com/u5t3SKS.png)
+
+
+![](https://i.imgur.com/dxnrwfX.png)
