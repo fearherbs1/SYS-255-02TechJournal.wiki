@@ -7,3 +7,4 @@
 5. `chgrp (group Name) (directory)` changes the owner of a directory
 6. `chmod g+w (directory)` gives a group permissions to a dirctory
 7. `id` show what groups the current user is in
+8. `chown (user) (item)` changes the owner of a file
