@@ -28,3 +28,8 @@ Success! our windows box has an ip address and the DHCP sever logged the entry!
 
 
 ## Part 3: Three other items related to DHCP
+### 1.) DHCP Reservations
+DHCP reservations are used when it is critical that the ip address of a particular machine does not change.
+This can be used on webservers, fileservers, ect.
+When a DHCP reservation is made, only the host with that particular mac address can use that ip address.
+This prevents the DHCP server from giving it out to another host and messing up all configurations that were done for other services on an IP basis.
