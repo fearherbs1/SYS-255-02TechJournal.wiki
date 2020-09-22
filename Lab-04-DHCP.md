@@ -25,3 +25,6 @@ Success! our windows box has an ip address and the DHCP sever logged the entry!
 
 
 ![](https://i.imgur.com/dxnrwfX.png)
+
+
+## Part 3: Three other items related to DHCP
