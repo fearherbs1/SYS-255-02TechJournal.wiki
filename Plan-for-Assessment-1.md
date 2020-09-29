@@ -7,4 +7,5 @@
 * Using the old dell server I have at home, I will set up a mini environment
 4. notes!
 * Double check This tech journal for all the info I will need, as this assessment is open notes.
-
+5. Command line.. Maybe?
+* If I have some extra time I could see if I can do these configurations over the Command line instead of the GUI's.
