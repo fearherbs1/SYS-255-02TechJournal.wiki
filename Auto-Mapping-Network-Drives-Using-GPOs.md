@@ -10,7 +10,7 @@ First We create the GPO under our SYS 255 OU
 ## Step 2: Edit GPO
 Next we Edit our GPO To Connect the Sales Drive.
 
-![](https://i.imgur.com/T5oNWWr.png)
+![](https://i.imgur.com/mGVtLk4.png)
 ![](https://i.imgur.com/ScfyAWN.png)
 
 
