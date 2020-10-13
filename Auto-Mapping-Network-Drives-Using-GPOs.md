@@ -10,6 +10,12 @@ First We create the GPO under our SYS 255 OU
 ## Step 2: Edit GPO
 Next we Edit our GPO To Connect the Sales Drive.
 
-
 ![](https://i.imgur.com/T5oNWWr.png)
+![](https://i.imgur.com/t91D5Cy.png)
+
+
+Then we set this GPO to only the Sales-Users Group
+
+![](https://i.imgur.com/ET9uF5E.png)
+
 
