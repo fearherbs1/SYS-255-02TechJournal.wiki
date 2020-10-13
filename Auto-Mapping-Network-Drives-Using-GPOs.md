@@ -19,3 +19,14 @@ Then we set this GPO to only the Sales-Users Group using targeting:
 ![](https://i.imgur.com/I8uvHTh.png)
 
 
+## Step 3 Update Group Policy and Check Results
+To Apply the Policy we run gpupdate /force on the workstation
+
+![](https://i.imgur.com/jC4qKyG.png)
+
+
+Then We can login as a member of the sales-users group and see the drive!
+
+![](https://i.imgur.com/MlA3t59.png)
+
+
