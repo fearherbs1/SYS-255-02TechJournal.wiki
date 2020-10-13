@@ -14,8 +14,8 @@ Next we Edit our GPO To Connect the Sales Drive.
 ![](https://i.imgur.com/t91D5Cy.png)
 
 
-Then we set this GPO to only the Sales-Users Group
+Then we set this GPO to only the Sales-Users Group using targeting:
 
-![](https://i.imgur.com/ET9uF5E.png)
+![](https://i.imgur.com/I8uvHTh.png)
 
 
