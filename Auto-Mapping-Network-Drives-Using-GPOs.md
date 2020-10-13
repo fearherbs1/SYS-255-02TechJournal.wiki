@@ -29,4 +29,10 @@ Then We can login as a member of the sales-users group and see the drive!
 
 ![](https://i.imgur.com/MlA3t59.png)
 
+We can also see the GPO being applied using gpresult /Scope user /v
+
+![](https://i.imgur.com/LScD4Xe.png)
+
+
+
 
