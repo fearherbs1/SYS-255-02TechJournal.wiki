@@ -16,7 +16,7 @@ We can check our results by running:
 ![](https://i.imgur.com/FE5Ctro.png)
 
 
-## We can also see our server in our Windows AD domain tool aswell.
+### We can also see our server in our Windows AD domain tool aswell.
 
 ![](https://i.imgur.com/s9bYF3U.png)
 
