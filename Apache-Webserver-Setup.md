@@ -14,7 +14,11 @@ and enable the service by using the command
 In order to access our webserver, we need to allow the traffic through our firewall.
 
 We can do this by using the commands:
-`firewall-cmd --permanent --add-service=http
-firewall-cmd --permanent --add-service=https
-firewall-cmd --reload`
+
+`firewall-cmd --permanent --add-service=http`
+
+`firewall-cmd --permanent --add-service=https`
+
+`firewall-cmd --reload`
+
 
