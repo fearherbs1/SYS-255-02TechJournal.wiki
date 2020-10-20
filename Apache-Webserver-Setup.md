@@ -22,7 +22,7 @@ We can do this by using the commands:
 `firewall-cmd --reload`
 
 
-##We can now navigate to the ip of our apache server to see the test page!
+## We can now navigate to the ip of our apache server to see the test page!
 
 ![](https://i.imgur.com/AlBS49y.png)
 
